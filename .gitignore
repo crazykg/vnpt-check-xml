@@ -1,0 +1,37 @@
+# Laravel
+/backend/vendor/
+/backend/.env
+/backend/.env.local
+/backend/.env.*.local
+/backend/storage/
+/backend/bootstrap/cache/
+/backend/.DS_Store
+/backend/node_modules/
+/backend/public/hot
+/backend/public/storage
+/backend/*.pem
+
+# Frontend
+/frontend/node_modules/
+/frontend/.env.local
+/frontend/dist/
+/frontend/.DS_Store
+
+# Database
+database_backup/*.sql
+database_backup/*.sql.gz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Misc
+Thumbs.db
+.env.*.local
+*.log
+DBMAU/20260101000000-20260131235959_T1UB.xml
+DBMAU/mau_thiet_bi_import_93007.xlsx
