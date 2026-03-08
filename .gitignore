@@ -19,7 +19,7 @@
 
 # Database
 database_backup/*.sql
-database_backup/*.sql.gz
+# .sql.gz files ARE committed for backup
 
 # IDE
 .vscode/
